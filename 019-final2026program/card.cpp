@@ -1,3 +1,5 @@
+// Happy New Year! my last code in 2026! see u there, i will crush 2027
+
 #include <iostream>
 #include <string>
 
@@ -36,6 +38,8 @@ int main()
     std::cout << "Enter goal: ";
     std::getline(std::cin, user.goal);
 
-    
+    card(user);
     return 0;
-}
+
+ } 
+
