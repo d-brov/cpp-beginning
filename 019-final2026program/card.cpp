@@ -10,6 +10,7 @@ struct Person
 };
 int main()
 {
+    Person user;
 
     return 0;
 }
